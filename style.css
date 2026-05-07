@@ -1,0 +1,246 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(180deg,#ffe6ef,#fff7fa);
+  overflow-x:hidden;
+  color:#5b3a4a;
+}
+
+/* PETALAS */
+.petal{
+  position:fixed;
+  top:-20px;
+  width:18px;
+  height:18px;
+  background:#ffb7d2;
+  border-radius:50% 0 50% 50%;
+  transform:rotate(45deg);
+  opacity:.8;
+  animation:fall linear forwards;
+  z-index:999;
+}
+
+@keyframes fall{
+  to{
+    transform:translateY(110vh) rotate(360deg);
+  }
+}
+
+header{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:40px 20px;
+  position:relative;
+}
+
+.hero{
+  max-width:900px;
+  animation:fadeUp 1.5s ease;
+}
+
+h1{
+  font-size:5rem;
+  color:#d85f93;
+  font-family:'Dancing Script',cursive;
+}
+
+.subtitle{
+  margin-top:20px;
+  font-size:1.3rem;
+  line-height:2;
+}
+
+.heart{
+  font-size:2rem;
+  margin-top:25px;
+  animation:pulse 1.5s infinite;
+}
+
+.music-btn,
+.message-btn,
+.open-btn{
+  margin-top:30px;
+  padding:15px 30px;
+  border:none;
+  border-radius:40px;
+  background:#d85f93;
+  color:white;
+  font-size:1rem;
+  cursor:pointer;
+  transition:.3s;
+  box-shadow:0 8px 20px rgba(216,95,147,.3);
+}
+
+.music-btn:hover,
+.message-btn:hover,
+.open-btn:hover{
+  transform:scale(1.05);
+  background:#bf4d80;
+}
+
+section{
+  padding:100px 10%;
+}
+
+.title{
+  text-align:center;
+  font-size:3rem;
+  margin-bottom:50px;
+  color:#c24c82;
+  font-family:'Dancing Script',cursive;
+}
+
+/* GALERIA */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.card{
+  background:white;
+  border-radius:25px;
+  overflow:hidden;
+  box-shadow:0 15px 35px rgba(216,95,147,.15);
+  transition:.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px) scale(1.02);
+}
+
+.card img{
+  width:100%;
+  height:400px;
+  object-fit:cover;
+}
+
+/* CONTADOR */
+.counter{
+  margin-top:70px;
+  background:rgba(255,255,255,.7);
+  backdrop-filter:blur(8px);
+  padding:40px;
+  border-radius:30px;
+  text-align:center;
+  box-shadow:0 10px 25px rgba(0,0,0,.05);
+}
+
+.counter h3{
+  font-size:2rem;
+  margin-bottom:20px;
+  color:#c24c82;
+}
+
+.time{
+  font-size:1.3rem;
+  line-height:2;
+}
+
+/* CARTA */
+.letter-box{
+  margin-top:70px;
+  text-align:center;
+}
+
+.letter{
+  max-width:800px;
+  margin:40px auto 0;
+  background:white;
+  padding:40px;
+  border-radius:25px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+  display:none;
+  animation:fadeUp 1s ease;
+  line-height:2;
+  font-size:1.1rem;
+}
+
+.letter.show{
+  display:block;
+}
+
+/* MENSAGENS */
+.message-box{
+  margin-top:60px;
+  text-align:center;
+}
+
+.message{
+  font-size:1.4rem;
+  margin-bottom:30px;
+  min-height:60px;
+}
+
+/* ESTRELAS */
+.star{
+  position:fixed;
+  width:3px;
+  height:3px;
+  background:white;
+  border-radius:50%;
+  animation:twinkle 2s infinite;
+  z-index:-1;
+}
+
+@keyframes twinkle{
+  0%,100%{
+    opacity:.2;
+  }
+  50%{
+    opacity:1;
+  }
+}
+
+@keyframes pulse{
+  0%,100%{
+    transform:scale(1);
+  }
+  50%{
+    transform:scale(1.2);
+  }
+}
+
+@keyframes fadeUp{
+  from{
+    opacity:0;
+    transform:translateY(30px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+footer{
+  padding:40px;
+  text-align:center;
+  color:#9c5b77;
+}
+
+@media(max-width:768px){
+
+  h1{
+    font-size:3.2rem;
+  }
+
+  .title{
+    font-size:2.3rem;
+  }
+
+  .subtitle{
+    font-size:1rem;
+  }
+
+  .card img{
+    height:300px;
+  }
+}

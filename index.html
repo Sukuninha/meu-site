@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Dia das Mães 🌸</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- AUDIO -->
+  <audio id="bgMusic" loop>
+    <source src="musica.mp3" type="audio/mp3">
+  </audio>
+
+  <!-- HERO -->
+  <header>
+
+    <div class="hero">
+
+      <h1>Feliz Dia das Mães 🌸</h1>
+
+      <p class="subtitle">
+        Para a mulher mais incrível que eu já conheci na minha vida.<br>
+        Seu amor, sua força, seu cuidado e seu carinho, deixam as coisas mais leves.
+      </p>
+
+      <div class="heart">💖</div>
+
+      <button class="music-btn" onclick="toggleMusic()">
+        🎵 Tocar Música
+      </button>
+
+    </div>
+
+  </header>
+
+  <!-- GALERIA -->
+  <section>
+
+    <h2 class="title">Fotinhas que eu amo demais ✨</h2>
+
+    <div class="gallery">
+
+      <!-- FOTO 1 -->
+      <div class="card">
+
+        <!-- TROQUE PELO NOME DA FOTO -->
+        <img src="foto1.jpeg" alt="Foto 1">
+
+      </div>
+
+      <!-- FOTO 2 -->
+      <div class="card">
+
+        <!-- TROQUE PELO NOME DA FOTO -->
+        <img src="foto2.jpeg" alt="Foto 2">
+
+      </div>
+
+    </div>
+
+    <!-- CONTADOR -->
+    <div class="counter">
+
+      <h3>Nosso Tempo Juntos ⏳</h3>
+
+      <div class="time" id="relationshipTime"></div>
+
+    </div>
+
+    <!-- CARTA -->
+    <div class="letter-box">
+
+      <button class="open-btn" onclick="openLetter()">
+        💌 Abrir Carta Especial
+      </button>
+
+      <div class="letter" id="letter">
+
+        Meu amor,<br><br>
+
+        Hoje é um dia especial porque celebra alguém ainda mais especial que é
+        você. 🌸<br><br>
+
+        Você é uma mãe maravilhosa, forte, carinhosa e cheia de amor.
+        Você é uma verdadeira guerreira, por mais que a sua vida seja um caos,
+        você nunca deixou de cuidar, dar amor e carinho para seus filhos, sempre se sacrificou por eles dando tudo o que há de melhor.
+        Eu sei que todo dia você se esforça por eles, e muita das vezes aguenta coisas por eles. E saiba que além de mim, eles têm muito orgulho da mamãe que Deus deu a eles.
+        Continue sendo sempre essa mamãe coruja que você é, você é uma mulher muito especial não só na minha vida, mas também na vida deles.
+        Eu tenho 100% de certeza de que eles vão ter um futuro maravilhoso graças a criação que você deu a eles.
+        Você é um espelho a ser seguido, mesmo com dificuldades e limitações, você sempre faz o possível e o impossível por eles.
+        E pode ter certeza, meu bebêzinho, que ele sentem muito, muito, mais muito orgulho de ter uma mamãe como você. 💖<br><br>
+
+        Tanto eu quanto seus filhos, te amamos infinitamente o infinito. ✨
+
+      </div>
+
+    </div>
+
+    <!-- MENSAGENS -->
+    <div class="message-box">
+
+      <div class="message" id="message">
+        Você é a definição de amor puro e verdadeiro 💕
+      </div>
+
+      <button class="message-btn" onclick="changeMessage()">
+        🌷 Nova Mensagem
+      </button>
+
+    </div>
+
+  </section>
+
+  <footer>
+    Feito pelo seu carioquinha com muito amor, carinho e de todo o meu coração 💖
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
